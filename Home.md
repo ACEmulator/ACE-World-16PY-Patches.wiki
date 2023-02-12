@@ -54,6 +54,7 @@ Publishing a new release is a two step process.
 - Navigate to https://github.com/ACEmulator/ACE-World-16PY-Patches/pulls
 - Open the pull request for the new version release you just created
 - Click the green "Squash and merge" button
+  - A repository administrator can override the branch protection and force the merge.
 - Click the green "Confirm squash and merge" button
 - Click the gray "Delete branch" button
 - Wait for appveyor to complete, and you will then see the new release here:
