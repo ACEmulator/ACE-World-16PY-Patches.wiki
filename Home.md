@@ -48,6 +48,7 @@ Publishing a new release is a two step process.
 
 ### Get approval for the new release
 - Ask for 2 contributors to approve the pending Pull request.
+  - A repository administrator can override this requirement.
 
 ### Merge the new release pull request
 - Navigate to https://github.com/ACEmulator/ACE-World-16PY-Patches/pulls
@@ -57,4 +58,6 @@ Publishing a new release is a two step process.
 - Click the gray "Delete branch" button
 
 ### Announce the new release
+- Wait for appveyor to complete, and you will then see the new release here:
+  - https://github.com/ACEmulator/ACE-World-16PY-Patches/releases
 - Update the #announcements channel in the ACEmulator discord
