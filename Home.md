@@ -46,6 +46,9 @@ Publishing a new release is a two step process.
 - Click the green "Create pull request" button
 - Wait for appveyor to complete. This may take many minutes.
 
+### Get approval for the new release
+- Ask for 2 contributors to approve the pending Pull request.
+
 ### Merge the new release pull request
 - Navigate to https://github.com/ACEmulator/ACE-World-16PY-Patches/pulls
 - Open the pull request for the new version release you just created
