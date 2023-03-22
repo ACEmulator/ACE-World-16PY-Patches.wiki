@@ -24,9 +24,9 @@ Publishing a new release is a two step process.
 
 ### Create the new branch
 - Navigate to https://github.com/ACEmulator/ACE-World-16PY-Patches
-- Click the "Master" drop down
+- Click the "master" drop down
 - In the search box, enter in your new version string of "v0.9.267" without the quotes
-- Click "Create branch: "v0.9.267 from 'master'
+- Click "Create branch: v0.9.267 from 'master'"
 
 ### Merging the approved pull requests into the new branch
 - Navigate to https://github.com/ACEmulator/ACE-World-16PY-Patches/pulls
